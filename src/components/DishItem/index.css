@@ -1,0 +1,114 @@
+.dish-item-container {
+  justify-content: space-between;
+  border: 1px solid gray;
+  border-radius: 12px;
+}
+
+.veg-border {
+  border: 1px solid #00923f;
+  align-self: flex-start;
+}
+
+.non-veg-border {
+  border: 1px solid #92282a;
+}
+
+.veg-round {
+  background-color: #00923f;
+  height: 25px;
+  width: 25px;
+  border-radius: 50%;
+  margin: 5px;
+}
+
+.non-veg-round {
+  background-color: #92282a;
+}
+
+.dish-details-container {
+  flex-grow: 1;
+}
+
+.dish-name {
+  font-family: 'Roboto';
+  font-size: 25px;
+  font-weight: 600;
+  margin-top: 0;
+}
+
+.dish-currency-price {
+  color: #525252;
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.dish-description {
+  color: #bfc3c7;
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.controller-container {
+  justify-content: space-between;
+  width: fit-content;
+  min-width: 150px;
+  padding: 10px;
+  border-radius: 50px;
+}
+
+.button {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: 600;
+  padding: 5px;
+}
+
+.quantity {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 18px;
+  margin: 0 10px;
+}
+
+.not-availability-text {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: 500;
+  margin: 5px 0;
+}
+
+.addon-availability-text {
+  color: #734ff4;
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: 500;
+  margin: 5px 0;
+}
+
+.dish-calories {
+  align-self: center;
+  min-width: 150px;
+  max-width: 250px;
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.dish-image {
+  align-self: flex-start;
+  width: 150px;
+  height: 150px;
+  border-radius: 12px;
+}
